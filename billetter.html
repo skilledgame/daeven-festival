@@ -43,11 +43,54 @@
 </header>
 <a href="forsalg.html" class="cdbar"><span>LINEUPEN SLIPPES OM</span><span class="dw" data-cdbar>–</span><span class="cta">MELD DEG PÅ FORSALG →</span></a>
 <main class="sub">
-<h1 class="dw zm">BILLETTER</h1>
-<p class="lead in-up">Salget åpner [DATO]. Påmeldte får early bird først.</p>
-<div class="actions in-up2"><a href="forsalg.html" class="btn">Meld deg på forsalg</a><a href="russegrupper.html" class="btn-ghost">For russegrupper</a></div>
+<h1 class="vh">Billetter</h1>
+<div class="tk-stage in-up" id="reserver">
+<div class="tk-card" id="tk">
+<button type="button" class="tk-front" id="tk-flip" aria-label="Snu billetten og forhåndsreserver">
+<span class="tk-main">
+<span class="tk-kicker">INNGANGSBILLETT · FORSALG</span>
+<span class="dw tk-word">DÆVEN!</span>
+<span class="tk-facts"><span><small>DATO</small>April 2027</span><span><small>STED</small>Byscenen Trondheim</span><span><small>TID</small>19:00–01:00</span></span>
+</span>
+<span class="tk-stub">
+<span class="tk-no"><small>NR.</small><span class="dw">0001</span></span>
+<span class="tk-turn">Snu<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16M3 21v-5h5"/></svg></span>
+</span>
+</button>
+<form class="tk-back" id="tk-form" novalidate inert>
+<div class="tk-top"><h2 class="dw">Forhåndsreserver<span class="o">!</span></h2><button type="button" class="tk-link" id="tk-unflip">Snu tilbake</button></div>
+<div class="tk-auth" id="tk-auth">
+<button type="button" class="tk-google" id="tk-google"><span class="tk-g" aria-hidden="true">G</span>Fortsett med Google</button>
+<div class="tk-or"><span></span>eller lag bruker med e-post<span></span></div>
+</div>
+<p class="tk-who" id="tk-who" hidden></p>
+<div class="tk-grid">
+<label class="tk-f">FORNAVN<input name="fornavn" type="text" autocomplete="given-name" required></label>
+<label class="tk-f">ETTERNAVN<input name="etternavn" type="text" autocomplete="family-name" required></label>
+<label class="tk-f tk-mail">E-POST<input name="epost" type="email" autocomplete="email" required></label>
+<label class="tk-f">MOBIL<input name="mobil" type="tel" autocomplete="tel" placeholder="+47"></label>
+<label class="tk-f">FØDSELSDATO<input name="fodselsdato" type="text" inputmode="numeric" placeholder="dd.mm.åååå"></label>
+<label class="tk-f tk-pass">PASSORD (MINST 8 TEGN)<input name="passord" type="password" autocomplete="new-password" minlength="8" required></label>
+<label class="tk-f">ANTALL BILLETTER<select name="antall"><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+<label class="tk-f">RUSSEGRUPPE (VALGFRITT)<input name="russegruppe" type="text"></label>
+</div>
+<div class="tk-checks">
+<label><input type="checkbox" name="vilkar" id="tk-terms"><span>Jeg godtar kjøpsvilkårene og personvernerklæringen, og at dere lagrer opplysningene mine.</span></label>
+<label><input type="checkbox" name="markedsforing"><span>Ja, dere kan sende meg e-post og SMS om Dæven (valgfritt).</span></label>
+</div>
+<p class="tk-err" id="tk-err" role="alert"></p>
+<button type="submit" class="btn tk-send" id="tk-send" disabled>Send reservasjon</button>
+</form>
+</div>
+<p class="tk-hint" id="tk-hint"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FF5000" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M9 11V5a2 2 0 0 1 4 0v6M13 10a2 2 0 0 1 4 0v1M17 11a2 2 0 0 1 4 0v4a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.4L4 15a2 2 0 0 1 3.4-2L9 15"/></svg>Trykk på billetten for å forhåndsreservere</p>
+<div class="tk-done" id="tk-done" hidden>
+<div class="tk-stamp"><div><span class="tk-sm">FORHÅNDSRESERVASJON</span><span class="dw tk-big">REGISTRERT</span><span class="tk-sm">DÆVEN! · APRIL 2027</span></div></div>
+<p class="tk-done-txt" id="tk-done-msg">Du er registrert.</p>
+</div>
+</div>
+<script type="module" src="assets/billett.js"></script>
 </main>
-<footer class="subftr"><span>Salg via Ticketmaster</span><span>Personvern · Kjøpsvilkår</span></footer>
+<footer class="subftr"><span>Russegruppe? Kjøp via gruppas egen lenke</span><span>Personvern · Kjøpsvilkår</span></footer>
 </div>
 </div>
 <div class="dim" data-menu-close></div>
@@ -72,12 +115,14 @@
 <a class="soc mail" href="mailto:info@dævenfestival.no" aria-label="E-post"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF5000" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 6l9 7 9-7"/></svg></a>
 </div>
 </div>
-<div class="box">
-<span class="partners-h">SAMARBEID OG PARTNERE</span>
-<a class="partner" href="russegrupper.html"><span class="ic dw" style="background:#FF5000;color:#0E0E0E">R</span><span><strong>Russegrupper</strong><small>Selg billetter, tjen penger og vinn scenen.</small></span><span class="arrow">→</span></a>
-<a class="partner" href="mailto:=Ambassad%C3%B8r"><span class="ic dw" style="border:2px solid #FF5000;color:#FF5000">A</span><span><strong>Ambassadører</strong><small>Bli Dævens kontakt på din skole og få fordeler.</small></span><span class="arrow">→</span></a>
-<a class="partner" href="mailto:=Sponsor"><span class="ic dw" style="background:#FFFFFF;color:#0E0E0E">P</span><span><strong>Sponsorer og partnere</strong><small>Nå tusenvis av 18-åringer på én kveld.</small></span><span class="arrow">→</span></a>
-<a class="partner" href="mailto:=Presse"><span class="ic dw" style="border:2px solid #FFFFFF">!</span><span><strong>Presse</strong><small>Pressebilder, logo og kontakt.</small></span><span class="arrow">→</span></a>
+<div class="join">
+<span class="join-h">BLI EN DEL AV DÆVEN!</span>
+<div class="tiles">
+<a class="tile hot" href="russegrupper.html"><span class="gh dw" aria-hidden="true">R</span><span class="ar" aria-hidden="true">↗</span><strong>Russegrupper</strong><small>Selg mest og ta over scenen.</small></a>
+<a class="tile" href="mailto:info@dævenfestival.no?subject=Crew"><span class="gh dw" aria-hidden="true">C</span><span class="ar" aria-hidden="true">↗</span><strong>Crew</strong><small>Jobb på festivalen: vakt, bar, rigg.</small></a>
+<a class="tile" href="mailto:info@dævenfestival.no?subject=Merkevare"><span class="gh dw" aria-hidden="true">M</span><span class="ar" aria-hidden="true">↗</span><strong>Merkevarer</strong><small>Nå hele russekullet på én kveld.</small></a>
+<a class="tile" href="info.html"><span class="gh dw" aria-hidden="true">F</span><span class="ar" aria-hidden="true">↗</span><strong>Foreldre</strong><small>Trygghet, regler og kontakt.</small></a>
+</div>
 </div>
 </aside>
 <script src="assets/main.js" defer></script>
