@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xn--dvenfestival-6cb.no/sitemap.xml
