@@ -74,18 +74,20 @@ button{font:inherit}
 /* Bli en del av Dæven – fire ruter */
 .join-h{display:block;margin-bottom:14px;font-size:12px;font-weight:700;letter-spacing:0.2em;color:var(--orange)}
 .tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.tile{position:relative;overflow:hidden;min-height:196px;padding:18px;border:1px solid var(--line);display:flex;flex-direction:column;justify-content:flex-end;transition:transform .35s var(--ease),border-color .25s}
-.tile .gh{position:absolute;right:-6px;bottom:-34px;font-size:170px;line-height:1;color:rgba(255,255,255,0.07);transition:transform .5s var(--ease)}
-.tile .ar{position:absolute;top:16px;right:18px;font-size:20px;color:var(--orange)}
+.tile{position:relative;overflow:hidden;min-height:220px;padding:18px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:flex-end;color:var(--bg);transition:transform .35s var(--ease)}
+.tile .ill{position:absolute;inset:0;width:100%;height:100%;transition:transform .5s var(--ease)}
+.tile .ill-t{font-family:Archivo,Inter,sans-serif;font-style:italic;font-weight:900;font-stretch:125%}
+.tile .ar{position:absolute;right:16px;bottom:16px;font-size:18px;font-weight:700}
 .tile strong{position:relative;font-size:17px}
-.tile small{position:relative;margin-top:5px;font-size:13px;line-height:1.4;color:var(--muted)}
-.tile.hot{background:var(--orange);border-color:var(--orange);color:var(--bg)}
-.tile.hot .gh{color:rgba(0,0,0,0.14)}
-.tile.hot .ar{color:var(--bg)}
-.tile.hot small{color:rgba(0,0,0,0.72)}
-.tile:hover{color:var(--white);transform:translateY(-4px);border-color:var(--orange)}
-.tile.hot:hover{color:var(--bg)}
-.tile:hover .gh{transform:scale(1.08) rotate(-4deg)}
+.tile small{position:relative;margin-top:4px;padding-right:20px;font-size:13px;line-height:1.35;color:rgba(0,0,0,0.75)}
+.t-russ{background:#FF5000}
+.t-crew{background:#2F5BFF;color:#fff}
+.t-crew small{color:rgba(255,255,255,0.85)}
+.t-merke{background:#16B565}
+.t-foreldre{background:#FF8CC6}
+.tile:hover{transform:translateY(-4px);color:var(--bg)}
+.t-crew:hover{color:#fff}
+.tile:hover .ill{transform:scale(1.05)}
 
 /* Hero */
 .hero{max-width:1560px;margin:0 auto;padding:clamp(40px,6vw,90px) var(--pad) 0;display:flex;flex-direction:column;gap:28px}
@@ -247,8 +249,7 @@ button{font:inherit}
   .menu-btn .txt{display:none}
   .menu{width:100%;border-left:0;padding:18px 20px 32px}
   .menu-nav a{font-size:40px}
-  .tile{min-height:164px;padding:16px}
-  .tile .gh{font-size:140px;bottom:-28px}
+  .tile{min-height:224px;padding:14px}
   .cdbar{font-size:11px;letter-spacing:0.1em;gap:10px;padding:9px 12px}
   .cdbar .cta{display:none}
   .cdbar .dw{font-size:14px}
